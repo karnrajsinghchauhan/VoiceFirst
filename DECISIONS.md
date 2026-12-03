@@ -320,3 +320,8 @@ Format: ID, date, decision, why, what would change it.
 - Decision: `/demo` gains two Cars24 scenarios (home inspection confirmed; test drive needs a new time) that run as a Cars24 tenant, so the agent says Cars24. `/cars24` is a private, noindex note (passcode) citing S-35 to S-40: it credits Cars24's existing voice agents, proposes only appointment confirmations, states that no lending or collection calls are made, and leaves commercial terms to agree. Cars24 discovery questions are 36-42. Rate limits per bucket can be overridden by `AV_RATE_LIMIT_<BUCKET>` (the test server raises demo and gate; production keeps 30 and 10).
 - Why: Karn wants to work with Cars24; Cars24 already runs voice AI at scale (S-36 to S-38), so the honest offer is a narrow, auditable addition.
 - Would change it: Cars24's answers to the discovery questions.
+
+## D-038 (2026-12-04) The site runs on ownermeetings.com (amends D-034)
+- Decision: the BookedMeetings site's URL is https://ownermeetings.com, the domain in Karn's Cloudflare account; bookedmeetings.com is registered to someone else (Namecheap, since 2021). Production is on Vercel's free Hobby plan (Karn, 2026-12-04); DNS records are DNS-only (not proxied) so Vercel can issue certificates.
+- Why: it is the domain Karn owns; Hobby costs nothing while the site is a pitch, not a store.
+- Would change it: buying bookedmeetings.com, or selling through the site (Vercel Pro).
