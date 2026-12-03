@@ -13,8 +13,8 @@ export const BRAND = {
   address: env("NEXT_PUBLIC_LEGAL_ADDRESS", process.env.NEXT_PUBLIC_LEGAL_ADDRESS, "[LEGAL_ADDRESS]"),
   email: env("NEXT_PUBLIC_CONTACT_EMAIL", process.env.NEXT_PUBLIC_CONTACT_EMAIL, "[CONTACT_EMAIL]"),
   securityEmail: env("NEXT_PUBLIC_SECURITY_EMAIL", process.env.NEXT_PUBLIC_SECURITY_EMAIL, "[SECURITY_EMAIL]"),
-  // D-034: bookedmeetings.com (Karn, 2026-11-28). Domain ownership is [CD] until bought.
-  siteUrl: env("NEXT_PUBLIC_SITE_URL", process.env.NEXT_PUBLIC_SITE_URL, "https://bookedmeetings.com"),
+  // D-038: the brand runs on ownermeetings.com, the domain Karn holds on Cloudflare.
+  siteUrl: env("NEXT_PUBLIC_SITE_URL", process.env.NEXT_PUBLIC_SITE_URL, "https://ownermeetings.com"),
 } as const;
 
 export const PITCH_NAME = "Agoda Voice";
